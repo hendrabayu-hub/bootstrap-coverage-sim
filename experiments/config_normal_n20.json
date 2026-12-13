@@ -1,0 +1,12 @@
+{
+  "name": "normal_n20",
+  "description": "Kontrol: data simetris N(0,1), n=20",
+  "dist": "normal",
+  "n": 20,
+  "R": 2000,
+  "B": 2000,
+  "alpha": 0.05,
+  "master_seed": 32,
+  "method": "fast",
+  "n_workers": 2
+}

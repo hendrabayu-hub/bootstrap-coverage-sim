@@ -1,0 +1,12 @@
+{
+  "name": "exponential_n20",
+  "description": "Data miring kanan Exp(1), sampel kecil n=20",
+  "dist": "exponential",
+  "n": 20,
+  "R": 2000,
+  "B": 2000,
+  "alpha": 0.05,
+  "master_seed": 32,
+  "method": "fast",
+  "n_workers": 2
+}

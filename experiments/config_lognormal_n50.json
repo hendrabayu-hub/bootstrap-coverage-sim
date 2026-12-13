@@ -1,0 +1,12 @@
+{
+  "name": "lognormal_n50",
+  "description": "Data sangat miring LogNormal(0,1), n=50",
+  "dist": "lognormal",
+  "n": 50,
+  "R": 2000,
+  "B": 2000,
+  "alpha": 0.05,
+  "master_seed": 32,
+  "method": "fast",
+  "n_workers": 2
+}
