@@ -1,0 +1,23 @@
+         1811920 function calls (1811918 primitive calls) in 0.987 seconds
+
+   Ordered by: cumulative time
+   List reduced from 107 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.987    0.987 core.py:83(run_study)
+        1    0.000    0.000    0.987    0.987 core.py:77(run_reps)
+      100    0.001    0.000    0.986    0.010 core.py:65(one_replication)
+      100    0.248    0.002    0.980    0.010 core.py:34(boot_ci_slow)
+   100000    0.063    0.000    0.426    0.000 fromnumeric.py:3737(mean)
+   100100    0.168    0.000    0.364    0.000 _methods.py:115(_mean)
+   100000    0.055    0.000    0.260    0.000 fromnumeric.py:3325(prod)
+   100000    0.108    0.000    0.206    0.000 fromnumeric.py:66(_wrapreduction)
+   100200    0.082    0.000    0.095    0.000 _methods.py:73(_count_reduce_items)
+   200704    0.090    0.000    0.090    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+   100204    0.033    0.000    0.033    0.000 {built-in method builtins.getattr}
+   201300    0.024    0.000    0.024    0.000 {built-in method builtins.issubclass}
+   100300    0.015    0.000    0.015    0.000 {built-in method builtins.hasattr}
+   100104    0.014    0.000    0.014    0.000 {method 'items' of 'dict' objects}
+   100403    0.014    0.000    0.014    0.000 {built-in method builtins.isinstance}
+
+

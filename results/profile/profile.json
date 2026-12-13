@@ -1,0 +1,172 @@
+{
+  "config": {
+    "name": "profile",
+    "dist": "exponential",
+    "n": 20,
+    "R": 100,
+    "B": 1000,
+    "alpha": 0.05,
+    "master_seed": 32
+  },
+  "metadata": {
+    "timestamp": "2026-12-13T20:54:48+07:00",
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_count": 2,
+    "git_commit": "22b776d"
+  },
+  "slow": {
+    "wall_s_under_profiler": 0.9871,
+    "total_function_calls": 1811920,
+    "top10": [
+      {
+        "function": "core.py:83(run_study)",
+        "ncalls": 1,
+        "tottime": 4e-05,
+        "cumtime": 0.98703,
+        "percall_cum": 0.98703144
+      },
+      {
+        "function": "core.py:77(run_reps)",
+        "ncalls": 1,
+        "tottime": 0.00028,
+        "cumtime": 0.9866,
+        "percall_cum": 0.98660386
+      },
+      {
+        "function": "core.py:65(one_replication)",
+        "ncalls": 100,
+        "tottime": 0.00119,
+        "cumtime": 0.98602,
+        "percall_cum": 0.0098602
+      },
+      {
+        "function": "core.py:34(boot_ci_slow)",
+        "ncalls": 100,
+        "tottime": 0.24772,
+        "cumtime": 0.98008,
+        "percall_cum": 0.00980082
+      },
+      {
+        "function": "fromnumeric.py:3737(mean)",
+        "ncalls": 100000,
+        "tottime": 0.06322,
+        "cumtime": 0.42632,
+        "percall_cum": 4.26e-06
+      },
+      {
+        "function": "_methods.py:115(_mean)",
+        "ncalls": 100100,
+        "tottime": 0.16798,
+        "cumtime": 0.36376,
+        "percall_cum": 3.63e-06
+      },
+      {
+        "function": "fromnumeric.py:3325(prod)",
+        "ncalls": 100000,
+        "tottime": 0.05467,
+        "cumtime": 0.26032,
+        "percall_cum": 2.6e-06
+      },
+      {
+        "function": "fromnumeric.py:66(_wrapreduction)",
+        "ncalls": 100000,
+        "tottime": 0.10761,
+        "cumtime": 0.20565,
+        "percall_cum": 2.06e-06
+      },
+      {
+        "function": "_methods.py:73(_count_reduce_items)",
+        "ncalls": 100200,
+        "tottime": 0.08236,
+        "cumtime": 0.09479,
+        "percall_cum": 9.5e-07
+      },
+      {
+        "function": "~:0(<method 'reduce' of 'numpy.ufunc' objects>)",
+        "ncalls": 200704,
+        "tottime": 0.08962,
+        "cumtime": 0.08962,
+        "percall_cum": 4.5e-07
+      }
+    ]
+  },
+  "fast": {
+    "wall_s_under_profiler": 0.0347,
+    "total_function_calls": 13416,
+    "top10": [
+      {
+        "function": "core.py:83(run_study)",
+        "ncalls": 1,
+        "tottime": 3e-05,
+        "cumtime": 0.03461,
+        "percall_cum": 0.03461081
+      },
+      {
+        "function": "core.py:77(run_reps)",
+        "ncalls": 1,
+        "tottime": 0.00024,
+        "cumtime": 0.03379,
+        "percall_cum": 0.03379494
+      },
+      {
+        "function": "core.py:65(one_replication)",
+        "ncalls": 100,
+        "tottime": 0.00132,
+        "cumtime": 0.03321,
+        "percall_cum": 0.00033209
+      },
+      {
+        "function": "core.py:47(boot_ci_fast)",
+        "ncalls": 100,
+        "tottime": 0.0105,
+        "cumtime": 0.02645,
+        "percall_cum": 0.00026445
+      },
+      {
+        "function": "_function_base_impl.py:4064(percentile)",
+        "ncalls": 100,
+        "tottime": 0.00054,
+        "cumtime": 0.0118,
+        "percall_cum": 0.00011796
+      },
+      {
+        "function": "_function_base_impl.py:4512(_quantile_unchecked)",
+        "ncalls": 100,
+        "tottime": 0.00025,
+        "cumtime": 0.01093,
+        "percall_cum": 0.00010933
+      },
+      {
+        "function": "_function_base_impl.py:3827(_ureduce)",
+        "ncalls": 100,
+        "tottime": 0.00035,
+        "cumtime": 0.01069,
+        "percall_cum": 0.00010686
+      },
+      {
+        "function": "_function_base_impl.py:4651(_quantile_ureduce_func)",
+        "ncalls": 100,
+        "tottime": 0.00023,
+        "cumtime": 0.01027,
+        "percall_cum": 0.00010266
+      },
+      {
+        "function": "_function_base_impl.py:4726(_quantile)",
+        "ncalls": 100,
+        "tottime": 0.00171,
+        "cumtime": 0.00991,
+        "percall_cum": 9.908e-05
+      },
+      {
+        "function": "~:0(<method 'mean' of 'numpy.ndarray' objects>)",
+        "ncalls": 200,
+        "tottime": 0.00017,
+        "cumtime": 0.00416,
+        "percall_cum": 2.079e-05
+      }
+    ]
+  }
+}

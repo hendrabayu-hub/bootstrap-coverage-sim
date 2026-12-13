@@ -1,0 +1,6 @@
+2026-12-13 20:55:17 | INFO | config config_normal_n20.json: {"name": "normal_n20", "description": "Kontrol: data simetris N(0,1), n=20", "dist": "normal", "n": 20, "R": 2000, "B": 2000, "alpha": 0.05, "master_seed": 32, "method": "fast", "n_workers": 2}
+2026-12-13 20:55:17 | INFO | env: python 3.13.18, numpy 2.5.3, scipy 1.18.1, git 22b776d
+2026-12-13 20:55:17 | INFO | selesai 2000 replikasi dalam 0.27 s
+2026-12-13 20:55:17 | INFO | bootstrap_percentile   coverage = 0.9310 (MCSE 0.0057), miss bawah = 0.0340, miss atas = 0.0350, lebar = 0.8371
+2026-12-13 20:55:17 | INFO | t_interval             coverage = 0.9530 (MCSE 0.0047), miss bawah = 0.0255, miss atas = 0.0215, lebar = 0.9205
+2026-12-13 20:55:17 | INFO | output: coverage.png, replications.csv, results.json, run.log

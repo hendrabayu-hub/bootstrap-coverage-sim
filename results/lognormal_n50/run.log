@@ -1,0 +1,6 @@
+2026-12-13 20:55:15 | INFO | config config_lognormal_n50.json: {"name": "lognormal_n50", "description": "Data sangat miring LogNormal(0,1), n=50", "dist": "lognormal", "n": 50, "R": 2000, "B": 2000, "alpha": 0.05, "master_seed": 32, "method": "fast", "n_workers": 2}
+2026-12-13 20:55:15 | INFO | env: python 3.13.18, numpy 2.5.3, scipy 1.18.1, git 22b776d
+2026-12-13 20:55:16 | INFO | selesai 2000 replikasi dalam 0.57 s
+2026-12-13 20:55:16 | INFO | bootstrap_percentile   coverage = 0.9040 (MCSE 0.0066), miss bawah = 0.0875, miss atas = 0.0085, lebar = 1.0705
+2026-12-13 20:55:16 | INFO | t_interval             coverage = 0.9070 (MCSE 0.0065), miss bawah = 0.0905, miss atas = 0.0025, lebar = 1.1217
+2026-12-13 20:55:16 | INFO | output: coverage.png, replications.csv, results.json, run.log

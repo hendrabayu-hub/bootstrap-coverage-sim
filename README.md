@@ -69,4 +69,21 @@ Setiap eksperimen menghasilkan `results/<name>/results.json` (ringkasan, config,
 
 ## Ringkasan hasil
 
-Lihat `results/*/results.json` dan notebook di `notebooks/`. Tabel ringkas diisi pada commit hasil.
+Coverage 95% CI untuk mean (R = 2000 replikasi, B = 2000 resample, nominal 0.95; ± = MCSE):
+
+| Eksperimen | Bootstrap persentil | Miss bawah / atas | t-interval | Runtime (2 worker) |
+|---|---|---|---|---|
+| exponential_n20 | 0.901 ± 0.007 | 0.084 / 0.015 | 0.917 ± 0.006 | 0.28 s |
+| lognormal_n50 | 0.904 ± 0.007 | 0.087 / 0.009 | 0.907 ± 0.006 | 0.57 s |
+| normal_n20 | 0.931 ± 0.006 | 0.034 / 0.035 | 0.953 ± 0.005 | 0.27 s |
+
+Kinerja (mesin 2 core; lihat `results/benchmark/`):
+
+| Pengukuran | Hasil |
+|---|---|
+| Optimasi (R=300, B=1000): slow → fast | 1.565 s → 0.048 s (**32.8×**), output identik (max diff 0e+00) |
+| Parallel beban besar (fast, R=2000, B=2000) | 2 worker 1.79×, 4 worker 2.09× |
+| Parallel beban kecil (fast, R=100, B=1000) | 2 worker 0.62×, 4 worker 0.48× (lebih lambat: overhead proses) |
+| Parallel baseline loop (slow, R=300, B=1000) | 2 worker 2.11×, 4 worker 2.03× |
+
+Semua versi parallel menghasilkan output **identik** dengan serial.

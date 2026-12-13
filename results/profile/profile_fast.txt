@@ -1,0 +1,23 @@
+         13416 function calls in 0.035 seconds
+
+   Ordered by: cumulative time
+   List reduced from 103 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.035    0.035 core.py:83(run_study)
+        1    0.000    0.000    0.034    0.034 core.py:77(run_reps)
+      100    0.001    0.000    0.033    0.000 core.py:65(one_replication)
+      100    0.011    0.000    0.026    0.000 core.py:47(boot_ci_fast)
+      100    0.001    0.000    0.012    0.000 _function_base_impl.py:4064(percentile)
+      100    0.000    0.000    0.011    0.000 _function_base_impl.py:4512(_quantile_unchecked)
+      100    0.000    0.000    0.011    0.000 _function_base_impl.py:3827(_ureduce)
+      100    0.000    0.000    0.010    0.000 _function_base_impl.py:4651(_quantile_ureduce_func)
+      100    0.002    0.000    0.010    0.000 _function_base_impl.py:4726(_quantile)
+      200    0.000    0.000    0.004    0.000 {method 'mean' of 'numpy.ndarray' objects}
+      200    0.001    0.000    0.004    0.000 _methods.py:115(_mean)
+      904    0.003    0.000    0.003    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+      100    0.000    0.000    0.002    0.000 {method 'std' of 'numpy.ndarray' objects}
+      100    0.000    0.000    0.002    0.000 _methods.py:217(_std)
+      100    0.001    0.000    0.002    0.000 _methods.py:148(_var)
+
+

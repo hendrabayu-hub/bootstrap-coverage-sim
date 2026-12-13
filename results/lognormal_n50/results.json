@@ -1,0 +1,41 @@
+{
+  "config": {
+    "name": "lognormal_n50",
+    "description": "Data sangat miring LogNormal(0,1), n=50",
+    "dist": "lognormal",
+    "n": 50,
+    "R": 2000,
+    "B": 2000,
+    "alpha": 0.05,
+    "master_seed": 32,
+    "method": "fast",
+    "n_workers": 2
+  },
+  "summary": {
+    "bootstrap_percentile": {
+      "coverage": 0.904,
+      "coverage_mcse": 0.006587260432076448,
+      "miss_below": 0.0875,
+      "miss_above": 0.0085,
+      "mean_width": 1.0705144956989519
+    },
+    "t_interval": {
+      "coverage": 0.907,
+      "coverage_mcse": 0.006494266702253611,
+      "miss_below": 0.0905,
+      "miss_above": 0.0025,
+      "mean_width": 1.1217294697537412
+    }
+  },
+  "runtime_s": 0.568,
+  "true_mean": 1.6487212707001282,
+  "metadata": {
+    "timestamp": "2026-12-13T20:55:15+07:00",
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_count": 2,
+    "git_commit": "22b776d"
+  }
+}

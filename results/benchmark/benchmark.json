@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-13T20:55:13+07:00",
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_count": 2,
+    "git_commit": "22b776d"
+  },
+  "cpu_count": 2,
+  "optimization": {
+    "slow_median_s": 1.5645216830000095,
+    "fast_median_s": 0.04763730700000224,
+    "speedup": 32.842362037802346,
+    "max_abs_diff": 0.0,
+    "identical": true
+  },
+  "parallel": {
+    "kecil": {
+      "serial_s": 0.015434632999983933,
+      "workers_2": {
+        "median_s": 0.024945288999958848,
+        "speedup": 0.6187393940398684,
+        "identical_to_serial": true
+      },
+      "workers_4": {
+        "median_s": 0.03218230099997754,
+        "speedup": 0.479600044757356,
+        "identical_to_serial": true
+      }
+    },
+    "besar": {
+      "serial_s": 0.6423993100000303,
+      "workers_2": {
+        "median_s": 0.35861411999997017,
+        "speedup": 1.791338584214374,
+        "identical_to_serial": true
+      },
+      "workers_4": {
+        "median_s": 0.3077639570000201,
+        "speedup": 2.0873117055743737,
+        "identical_to_serial": true
+      }
+    },
+    "slow": {
+      "serial_s": 1.3998124000000303,
+      "workers_2": {
+        "median_s": 0.6645703620000063,
+        "speedup": 2.1063419015367058,
+        "identical_to_serial": true
+      },
+      "workers_4": {
+        "median_s": 0.6907736,
+        "speedup": 2.0264416590327574,
+        "identical_to_serial": true
+      }
+    }
+  }
+}

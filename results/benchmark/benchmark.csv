@@ -1,0 +1,12 @@
+part,workload,variant,workers,median_s,min_s
+B,"R=300,B=1000",slow (loop),1,1.5645,1.4653
+B,"R=300,B=1000",fast (batched),1,0.0476,0.0456
+C,"kecil: R=100,B=1000,fast",serial,1,0.0154,0.0154
+C,"kecil: R=100,B=1000,fast",parallel,2,0.0249,0.0239
+C,"kecil: R=100,B=1000,fast",parallel,4,0.0322,0.0302
+C,"besar: R=2000,B=2000,fast",serial,1,0.6424,0.6420
+C,"besar: R=2000,B=2000,fast",parallel,2,0.3586,0.2902
+C,"besar: R=2000,B=2000,fast",parallel,4,0.3078,0.2993
+C,"slow: R=300,B=1000,slow",serial,1,1.3998,1.3482
+C,"slow: R=300,B=1000,slow",parallel,2,0.6646,0.6638
+C,"slow: R=300,B=1000,slow",parallel,4,0.6908,0.6906

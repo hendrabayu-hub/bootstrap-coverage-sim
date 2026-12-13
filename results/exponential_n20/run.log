@@ -1,0 +1,6 @@
+2026-12-13 20:55:14 | INFO | config config_exponential_n20.json: {"name": "exponential_n20", "description": "Data miring kanan Exp(1), sampel kecil n=20", "dist": "exponential", "n": 20, "R": 2000, "B": 2000, "alpha": 0.05, "master_seed": 32, "method": "fast", "n_workers": 2}
+2026-12-13 20:55:14 | INFO | env: python 3.13.18, numpy 2.5.3, scipy 1.18.1, git 22b776d
+2026-12-13 20:55:14 | INFO | selesai 2000 replikasi dalam 0.28 s
+2026-12-13 20:55:14 | INFO | bootstrap_percentile   coverage = 0.9010 (MCSE 0.0067), miss bawah = 0.0840, miss atas = 0.0150, lebar = 0.8067
+2026-12-13 20:55:14 | INFO | t_interval             coverage = 0.9175 (MCSE 0.0062), miss bawah = 0.0780, miss atas = 0.0045, lebar = 0.8914
+2026-12-13 20:55:14 | INFO | output: coverage.png, replications.csv, results.json, run.log
