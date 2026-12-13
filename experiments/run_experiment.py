@@ -42,7 +42,7 @@ def plot_results(out: np.ndarray, cfg: dict, summ: dict, path) -> None:
     ax.bar(labels, cov, yerr=err, capsize=6, color=["#2a6fb0", "#8a63b8"], alpha=0.85)
     ax.axhline(1 - cfg["alpha"], color="k", ls="--", lw=1, label="nominal 0.95")
     for i, c in enumerate(cov):
-        ax.text(i, c + 0.012, f"{c:.3f}", ha="center", fontsize=10)
+        ax.text(i, c + err[i] + 0.004, f"{c:.3f}", ha="center", fontsize=10)
     ax.set_ylim(0.8, 1.0)
     ax.set_ylabel("coverage empiris (± 1.96 MCSE)")
     ax.set_title(f"{cfg['dist']}, n = {cfg['n']}, R = {cfg['R']}, B = {cfg['B']}", fontsize=10)

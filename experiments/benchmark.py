@@ -80,7 +80,8 @@ def main() -> None:
     ax.set_ylabel("runtime (s, median)")
     ax.set_title(f"Optimasi: speedup {t_slow / t_fast:.0f}x (R=300, B=1000)", fontsize=10)
     for i, v in enumerate([t_slow, t_fast]):
-        ax.text(i, v, f"{v:.2f}s", ha="center", va="bottom")
+        ax.text(i, v, f"{v:.3f}s", ha="center", va="bottom")
+    ax.set_ylim(0, t_slow * 1.15)
     ax = axes[1]
     labels = list(par.keys())
     xs = np.arange(len(labels)); wdt = 0.27
@@ -88,7 +89,9 @@ def main() -> None:
         vals = [1.0 if key == "serial" else par[l][key]["speedup"] for l in labels]
         ax.bar(xs + (k - 1) * wdt, vals, wdt, color=col, label=key.replace("_", " = ").replace("workers", "workers"))
     ax.axhline(1, color="k", lw=0.8)
-    ax.set_xticks(xs, [f"{l}" for l in labels])
+    tick = {"kecil": "kecil (fast)\nR=100, B=1000", "besar": "besar (fast)\nR=2000, B=2000",
+            "slow": "baseline loop\nR=300, B=1000"}
+    ax.set_xticks(xs, [tick[l] for l in labels])
     ax.set_ylabel("speedup vs serial")
     ax.set_title(f"Parallel (ProcessPool, {os.cpu_count()} core)", fontsize=10)
     ax.legend(fontsize=8)
