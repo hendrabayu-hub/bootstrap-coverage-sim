@@ -28,6 +28,15 @@ bootstrap-coverage-sim/
 └── results/                  # output yang di-commit (JSON, CSV, PNG, log)
 ```
 
+## Repo GitHub
+
+https://github.com/hendrabayu-hub/bootstrap-coverage-sim
+
+```bash
+git clone https://github.com/hendrabayu-hub/bootstrap-coverage-sim.git
+cd bootstrap-coverage-sim
+```
+
 ## Setup
 
 Dibutuhkan Python 3.11 atau lebih baru (hasil dibuat dengan Python 3.13.18).
